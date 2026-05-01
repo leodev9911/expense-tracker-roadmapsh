@@ -1,0 +1,15 @@
+{
+    "name": "expense-tracker",
+    "type": "module",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "bin": {
+        "expense-tracker": "./index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "leodev9911",
+    "license": "ISC"
+}
