@@ -1,6 +1,6 @@
 # Expense Tracker CLI
 
-This is a project from Roadmap.sh: https://roadmap.sh/projects/task-tracker
+This is a project from Roadmap.sh: https://roadmap.sh/projects/expense-tracker
 
 A simple command-line expense tracker application built with Node.js that allows you to manage your expenses directly from the terminal.
 
